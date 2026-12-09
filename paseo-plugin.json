@@ -1,0 +1,24 @@
+{
+  "id": "paseo-antigravity-swarm",
+  "name": "Antigravity Swarm",
+  "description": "Live, read-only visualization and worker transcript inspection for Antigravity native swarms in Paseo.",
+  "icon": "assets/icon.png",
+  "media": [
+    "assets/01-hive-graph.png",
+    "assets/07-hive-replay.gif",
+    "assets/02-mentions-graph.png",
+    "assets/03-overview.png",
+    "assets/04-board.png",
+    "assets/05-members.png",
+    "assets/06-worker-transcript.png"
+  ],
+  "translations": {
+    "zh-CN": {
+      "name": "Antigravity Swarm 协作面板",
+      "description": "在 Paseo 中实时只读展示 Antigravity 原生多 Agent Swarm 的蜂巢图、关系回放、留言板、总览与 Worker 执行轨迹。"
+    }
+  },
+  "requirements": {
+    "paseo": ">=0.17.4"
+  }
+}
